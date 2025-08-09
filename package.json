@@ -1,0 +1,44 @@
+{
+  "name": "android-cicd",
+  "version": "1.0.0",
+  "description": "Complete CI/CD pipeline for Android apps with Play Store deployment",
+  "main": "index.js",
+  "bin": {
+    "android-cicd": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\"",
+    "postinstall": "node postinstall.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/android-cicd-template.git"
+  },
+  "keywords": [
+    "android",
+    "cicd",
+    "deployment",
+    "playstore",
+    "fastlane",
+    "github-actions",
+    "automation",
+    "devops"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/your-org/android-cicd-template/issues"
+  },
+  "homepage": "https://github.com/your-org/android-cicd-template#readme",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^9.4.1",
+    "fs-extra": "^11.1.0",
+    "inquirer": "^8.2.5",
+    "js-yaml": "^4.1.0",
+    "ora": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

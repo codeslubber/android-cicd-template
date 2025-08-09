@@ -1,0 +1,34 @@
+# GitHub Template Repository Configuration
+
+name: Android CI/CD Template
+description: Production-ready CI/CD pipeline for Android apps with Play Store deployment
+topics:
+  - android
+  - cicd
+  - deployment
+  - automation
+  - fastlane
+  - github-actions
+  - playstore
+  - devops
+
+# Template repository settings
+template:
+  include_all_branches: false
+  
+# Files to include when using as template
+include:
+  - .github/workflows/
+  - .cicd/
+  - fastlane/
+  - scripts/
+  - README.md
+  - setup.sh
+  - LICENSE
+
+# Files to exclude
+exclude:
+  - .git/
+  - node_modules/
+  - .env
+  - local.properties
